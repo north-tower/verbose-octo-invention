@@ -1,0 +1,109 @@
+{
+  "kind": "collectionType",
+  "collectionName": "products",
+  "info": {
+    "singularName": "product",
+    "pluralName": "products",
+    "displayName": "Product"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "Name": {
+      "type": "string"
+    },
+    "slug": {
+      "type": "uid",
+      "targetField": "Name"
+    },
+    "Brand": {
+      "type": "string"
+    },
+    "Price": {
+      "type": "decimal"
+    },
+    "originalPrice": {
+      "type": "decimal"
+    },
+    "description": {
+      "type": "blocks"
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "gallery": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "rating": {
+      "type": "decimal"
+    },
+    "review": {
+      "type": "integer"
+    },
+    "notes": {
+      "type": "json"
+    },
+    "sizes": {
+      "type": "json"
+    },
+    "isNew": {
+      "type": "boolean"
+    },
+    "isBestseller": {
+      "type": "boolean"
+    },
+    "isFeatured": {
+      "type": "boolean"
+    },
+    "category": {
+      "type": "enumeration",
+      "enum": [
+        "for-her ",
+        "for-him",
+        "unisex"
+      ]
+    },
+    "fragranceFamily": {
+      "type": "enumeration",
+      "enum": [
+        "floral",
+        "oriental",
+        "woody",
+        "fresh",
+        "gourmand",
+        "spicy"
+      ]
+    },
+    "stock": {
+      "type": "integer"
+    },
+    "sku": {
+      "type": "string"
+    },
+    "seoTitle": {
+      "type": "string"
+    },
+    "seoDescription": {
+      "type": "string"
+    },
+    "published": {
+      "type": "datetime"
+    }
+  }
+}
